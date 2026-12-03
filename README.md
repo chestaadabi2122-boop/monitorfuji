@@ -25,3 +25,4 @@ Screen rotation is supported (portrait and landscape).
 | `app/src/main/java/com/example/fujimonitor/MainActivity.kt` | Screen and buttons |
 | `app/src/main/AndroidManifest.xml` | Permissions and rotation setting |
 | `.github/workflows/build.yml` | Builds the APK on GitHub |
+
